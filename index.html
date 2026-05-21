@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Banking Chatbot</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <main class="app-shell">
+    <section class="hero-panel">
+      <p class="eyebrow">Banking And Financial Services</p>
+      <h1>Smart Banking Chatbot</h1>
+      <p class="hero-copy">
+        A simple chatbot that answers routine banking queries like account balance,
+        recent transactions, loan details, card blocking, and branch support.
+      </p>
+
+      <div class="feature-grid">
+        <article class="feature-card">
+          <h2>Fast Answers</h2>
+          <p>Responds instantly to common banking questions.</p>
+        </article>
+        <article class="feature-card">
+          <h2>Guided Support</h2>
+          <p>Helps users understand the next step for common requests.</p>
+        </article>
+        <article class="feature-card">
+          <h2>Demo Safe</h2>
+          <p>Uses sample responses only and does not access real accounts.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="chat-panel">
+      <div class="chat-header">
+        <div>
+          <p class="chat-label">Assistant</p>
+          <h2>BankBot</h2>
+        </div>
+        <span class="status-pill">Online</span>
+      </div>
+
+      <div id="chatMessages" class="chat-messages" aria-live="polite"></div>
+
+      <div class="quick-actions">
+        <button class="quick-btn" data-prompt="Show my account balance">Account balance</button>
+        <button class="quick-btn" data-prompt="Show recent transactions">Transactions</button>
+        <button class="quick-btn" data-prompt="Tell me about loan options">Loan info</button>
+        <button class="quick-btn" data-prompt="I want to block my card">Block card</button>
+      </div>
+
+      <form id="chatForm" class="chat-form">
+        <input
+          id="userInput"
+          type="text"
+          placeholder="Ask about balance, loans, cards, or branch support..."
+          autocomplete="off"
+          required
+        >
+        <button type="submit">Send</button>
+      </form>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
